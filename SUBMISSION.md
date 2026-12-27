@@ -35,7 +35,7 @@ second gauge MILP encoding agrees on 9 hard rows. Negative control and
 clean-copy test included. Novelty checked 27 Dec 2026 (OEIS incl.
 b-file/Links searches, Zenodo/DataCite, EPAD Dec-2026): no consecutive
 u(M) table beyond M=1201 located; dated negative search, not priority
-proof.
+proof. Superseded: issue #797 had listed M<=9007; novelty withdrawn.
 
 Outcome class: PARTIAL (finite table).
 Consent to publish this submission and the package: yes.
@@ -46,3 +46,12 @@ but did not personally check the mathematics. It has not been peer
 reviewed.
 
 David Balsa <davidbp87@gmail.com>
+
+---
+Correction (27 Dec 2026): see README correction section. Novelty
+withdrawn (teorth/erdosproblems issue #797, 24 Dec 2026, listed every
+odd M <= 9007); values cross-checked against it with
+check_issue797.py, 0 mismatches. Signed David Balsa
+<davidbp87@gmail.com>, consent to publish yes, AI disclosure Muse
+(Meta) Spark 1.3, David authorised and did not personally check the
+mathematics, no peer review.
