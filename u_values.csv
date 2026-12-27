@@ -1,0 +1,201 @@
+M,n,u,method
+1203,601,799,pq formula
+1205,602,959,pq formula
+1207,603,1119,pq formula
+1209,604,675,pqr formula (proved in README)
+1211,605,1031,pq formula
+1213,606,1212,prime-power formula
+1215,607,367,MILP exact (HiGHS, solver-trusted optimality)
+1217,608,1216,prime-power formula
+1219,609,1143,pq formula
+1221,610,671,pqr formula (proved in README)
+1223,611,1222,prime-power formula
+1225,612,731,MILP exact (HiGHS, solver-trusted optimality)
+1227,613,815,pq formula
+1229,614,1228,prime-power formula
+1231,615,1230,prime-power formula
+1233,616,676,MILP exact (HiGHS, solver-trusted optimality)
+1235,617,829,pqr formula (proved in README)
+1237,618,1236,prime-power formula
+1239,619,629,pqr formula (proved in README)
+1241,620,1151,pq formula
+1243,621,1119,pq formula
+1245,622,567,pqr formula (proved in README)
+1247,623,1175,pq formula
+1249,624,1248,prime-power formula
+1251,625,686,MILP exact (HiGHS, solver-trusted optimality)
+1253,626,1067,pq formula
+1255,627,999,pq formula
+1257,628,835,pq formula
+1259,629,1258,prime-power formula
+1261,630,1151,pq formula
+1263,631,839,pq formula
+1265,632,843,pqr formula (proved in README)
+1267,633,1079,pq formula
+1269,634,631,MILP exact (HiGHS, solver-trusted optimality)
+1271,635,1199,pq formula
+1273,636,1187,pq formula
+1275,637,475,MILP exact (HiGHS, solver-trusted optimality)
+1277,638,1276,prime-power formula
+1279,639,1278,prime-power formula
+1281,640,651,pqr formula (proved in README)
+1283,641,1282,prime-power formula
+1285,642,1023,pq formula
+1287,643,506,MILP exact (HiGHS, solver-trusted optimality)
+1289,644,1288,prime-power formula
+1291,645,1290,prime-power formula
+1293,646,859,pq formula
+1295,647,817,pqr formula (proved in README)
+1297,648,1296,prime-power formula
+1299,649,863,pq formula
+1301,650,1300,prime-power formula
+1303,651,1302,prime-power formula
+1305,652,426,MILP exact (HiGHS, solver-trusted optimality)
+1307,653,1306,prime-power formula
+1309,654,927,pqr formula (proved in README)
+1311,655,749,pqr formula (proved in README)
+1313,656,1199,pq formula
+1315,657,1047,pq formula
+1317,658,875,pq formula
+1319,659,1318,prime-power formula
+1321,660,1320,prime-power formula
+1323,661,470,MILP exact (HiGHS, solver-trusted optimality)
+1325,662,982,MILP exact (HiGHS, solver-trusted optimality)
+1327,663,1326,prime-power formula
+1329,664,883,pq formula
+1331,665,1198,prime-power formula
+1333,666,1259,pq formula
+1335,667,609,pqr formula (proved in README)
+1337,668,1139,pq formula
+1339,669,1223,pq formula
+1341,670,736,MILP exact (HiGHS, solver-trusted optimality)
+1343,671,1247,pq formula
+1345,672,1071,pq formula
+1347,673,895,pq formula
+1349,674,1259,pq formula
+1351,675,1151,pq formula
+1353,676,747,pqr formula (proved in README)
+1355,677,1079,pq formula
+1357,678,1275,pq formula
+1359,679,746,MILP exact (HiGHS, solver-trusted optimality)
+1361,680,1360,prime-power formula
+1363,681,1287,pq formula
+1365,682,370,Bendkule 3qrs formula (aiXiv:2612.03873) + annealing witness
+1367,683,1366,prime-power formula
+1369,684,1331,prime-power formula
+1371,685,911,pq formula
+1373,686,1372,prime-power formula
+1375,687,909,MILP exact (HiGHS, solver-trusted optimality)
+1377,688,616,MILP exact (HiGHS, solver-trusted optimality)
+1379,689,1175,pq formula
+1381,690,1380,prime-power formula
+1383,691,919,pq formula
+1385,692,1103,pq formula
+1387,693,1295,pq formula
+1389,694,923,pq formula
+1391,695,1271,pq formula
+1393,696,1187,pq formula
+1395,697,458,Fang formula (aiXiv:2611.03542, conditional) + annealing witness; MILP optimality not proved in 900s
+1397,698,1259,pq formula
+1399,699,1398,prime-power formula
+1401,700,931,pq formula
+1403,701,1319,pq formula
+1405,702,1119,pq formula
+1407,703,717,pqr formula (proved in README)
+1409,704,1408,prime-power formula
+1411,705,1311,pq formula
+1413,706,776,MILP exact (HiGHS, solver-trusted optimality)
+1415,707,1127,pq formula
+1417,708,1295,pq formula
+1419,709,785,pqr formula (proved in README)
+1421,710,1140,MILP exact (HiGHS, solver-trusted optimality)
+1423,711,1422,prime-power formula
+1425,712,539,MILP exact (HiGHS, solver-trusted optimality)
+1427,713,1426,prime-power formula
+1429,714,1428,prime-power formula
+1431,715,715,MILP exact (HiGHS, solver-trusted optimality)
+1433,716,1432,prime-power formula
+1435,717,909,pqr formula (proved in README)
+1437,718,955,pq formula
+1439,719,1438,prime-power formula
+1441,720,1299,pq formula
+1443,721,813,pqr formula (proved in README)
+1445,722,1066,MILP exact (HiGHS, solver-trusted optimality)
+1447,723,1446,prime-power formula
+1449,724,542,MILP exact (HiGHS, solver-trusted optimality)
+1451,725,1450,prime-power formula
+1453,726,1452,prime-power formula
+1455,727,665,pqr formula (proved in README)
+1457,728,1379,pq formula
+1459,729,1458,prime-power formula
+1461,730,971,pq formula
+1463,731,1045,pqr formula (proved in README)
+1465,732,1167,pq formula
+1467,733,806,MILP exact (HiGHS, solver-trusted optimality)
+1469,734,1343,pq formula
+1471,735,1470,prime-power formula
+1473,736,979,pq formula
+1475,737,1096,MILP exact (HiGHS, solver-trusted optimality)
+1477,738,1259,pq formula
+1479,739,849,pqr formula (proved in README)
+1481,740,1480,prime-power formula
+1483,741,1482,prime-power formula
+1485,742,363,Fang formula (aiXiv:2611.03542, conditional) + annealing witness; MILP optimality not proved in 900s
+1487,743,1486,prime-power formula
+1489,744,1488,prime-power formula
+1491,745,761,pqr formula (proved in README)
+1493,746,1492,prime-power formula
+1495,747,1017,pqr formula (proved in README)
+1497,748,995,pq formula
+1499,749,1498,prime-power formula
+1501,750,1403,pq formula
+1503,751,826,MILP exact (HiGHS, solver-trusted optimality)
+1505,752,955,pqr formula (proved in README)
+1507,753,1359,pq formula
+1509,754,1003,pq formula
+1511,755,1510,prime-power formula
+1513,756,1407,pq formula
+1515,757,693,pqr formula (proved in README)
+1517,758,1439,pq formula
+1519,759,1222,MILP exact (HiGHS, solver-trusted optimality)
+1521,760,719,MILP exact (HiGHS, solver-trusted optimality)
+1523,761,1522,prime-power formula
+1525,762,1134,MILP exact (HiGHS, solver-trusted optimality)
+1527,763,1015,pq formula
+1529,764,1379,pq formula
+1531,765,1530,prime-power formula
+1533,766,783,pqr formula (proved in README)
+1535,767,1223,pq formula
+1537,768,1455,pq formula
+1539,769,698,MILP exact (HiGHS, solver-trusted optimality)
+1541,770,1451,pq formula
+1543,771,1542,prime-power formula
+1545,772,707,pqr formula (proved in README)
+1547,773,1117,pqr formula (proved in README)
+1549,774,1548,prime-power formula
+1551,775,861,pqr formula (proved in README)
+1553,776,1552,prime-power formula
+1555,777,1239,pq formula
+1557,778,856,MILP exact (HiGHS, solver-trusted optimality)
+1559,779,1558,prime-power formula
+1561,780,1331,pq formula
+1563,781,1039,pq formula
+1565,782,1247,pq formula
+1567,783,1566,prime-power formula
+1569,784,1043,pq formula
+1571,785,1570,prime-power formula
+1573,786,1296,MILP exact (HiGHS, solver-trusted optimality)
+1575,787,314,MILP exact (HiGHS gauge encoding, solver-trusted optimality); diagonal encoding incumbent 314, optimality not proved in 900s
+1577,788,1475,pq formula
+1579,789,1578,prime-power formula
+1581,790,911,pqr formula (proved in README)
+1583,791,1582,prime-power formula
+1585,792,1263,pq formula
+1587,793,986,MILP exact (HiGHS, solver-trusted optimality)
+1589,794,1355,pq formula
+1591,795,1511,pq formula
+1593,796,799,MILP exact (HiGHS, solver-trusted optimality)
+1595,797,1077,pqr formula (proved in README)
+1597,798,1596,prime-power formula
+1599,799,905,pqr formula (proved in README)
+1601,800,1600,prime-power formula
