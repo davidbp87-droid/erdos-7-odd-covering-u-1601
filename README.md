@@ -11,15 +11,33 @@ u(M) = 0. The problem is open; a $25 prize is listed for a verifiable
 resolution. This package is a **finite partial result** and claims no prize:
 every u(M) below is positive.
 
+
+## Correction (27 Dec 2026, reviewer verdicts q711e3 / sbyabr)
+
+**Novelty withdrawn.** This range is not new either: the reviewer
+pointed out that teorth/erdosproblems issue #797 (24 Dec 2026) had
+already listed u(M) for every odd M ≤ 9007, which covers
+1203 ≤ M ≤ 1601, and asked that that repository's issues be checked
+before extending the table further. We have now checked: on
+27 Dec 2026 `check_issue797.py` reconstructed the issue's values
+from its search-free bound T(M) plus its 398 listed exceptions and
+matched every row of `u_values.csv` (see `check_issue797.log`),
+including the three conditional rows u(1365) = 370, u(1395) = 458,
+u(1485) = 363, which appear in the issue's exception list. That list
+rests on unreviewed exhaustive branch and bound there, so those
+three rows stay conditional as stated below; agreement is a
+cross-check, not a proof. This package is an independent
+recomputation with witnesses, not an extension of the known table,
+and the table will not be extended further without checking that
+repository's issues first.
+
 ## Result (27 Dec 2026)
 
 `u_values.csv` gives u(M) for all 200 odd M with 1203 ≤ M ≤ 1601
 (n = 601,…,800 in A399152), with a witnessing choice of residues for each M
-in `witnesses.jsonl`. This extends the OEIS page values (n ≤ 64),
-Bendkule's December 2026 table (aiXiv:2612.03873, n ≤ 205), the author's
-table M = 413,…,801 (VERIFIED at Erdős Problem a Day, sbyabr) and the
-author's table M = 803,…,1201 published earlier on 27 Dec 2026
-(github.com/davidbp87-droid/erdos-7-odd-covering-u-1201).
+in `witnesses.jsonl`. Originally presented as extending the earlier
+tables; see the correction above: issue #797 already listed this
+range, so this is an independent recomputation.
 Spot values: u(1215) = 367, u(1287) = 506, u(1305) = 426, u(1365) = 370
 (conditional, below), u(1395) = 458 (conditional), u(1449) = 542,
 u(1485) = 363 (conditional), u(1575) = 314. The smallest ratio u(M)/M in
@@ -79,6 +97,9 @@ by MILP, 1 value M = 1365 = 3·5·7·13 by Bendkule's formula, 2 values
   did not prove M = 1365 within 600 s; that row stays conditional.)
 - Clean-copy test: `verify7.py` run from a fresh copy of the package
   passes (see `clean_copy.log`).
+- `check_issue797.py` (added 27 Dec 2026): reconstructs issue #797's
+  values (bound T(M) + 398 exceptions) and matches all 200 rows;
+  negative control included. See `check_issue797.log`.
 - Trust assumptions: MILP optimality for the 32 MILP rows (HiGHS, no
   certificate); Bendkule's lower bound for M = 1365; Fang's lower bound
   for M = 1395, 1485. Everything else is proved or brute-force checked.
@@ -91,7 +112,10 @@ located), OEIS A399152 (64 terms on the page; Bendkule to M = 411 plus
 isolated dual-verified values including M = 1365; no b-file/Links terms
 beyond 1201 found in searches), Zenodo/DataCite December 2026 #7 deposits
 (min-modulus / distortion results, no consecutive u(M) tables), aiXiv
-Bendkule/Fang as cited. Dated negative search, not a proof of priority.
+Bendkule/Fang as cited. Dated negative search, not a proof of
+priority. **Superseded 27 Dec 2026:** the search missed
+teorth/erdosproblems issue #797 (24 Dec 2026), which listed every
+odd M ≤ 9007; novelty is withdrawn (see correction above).
 
 ## Caveats
 
@@ -105,6 +129,7 @@ Bendkule/Fang as cited. Dated negative search, not a proof of priority.
 ```
 python3 solve7.py 1203 1601   # needs scipy; checkpoints; hours (900s caps)
 python3 verify7.py            # stdlib only
+python3 check_issue797.py     # cross-check vs issue #797, stdlib only
 python3 verify_gauge.py 1215 1225 1275 1323 1425 1521 1573 1575 1593
 ```
 
